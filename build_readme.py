@@ -105,7 +105,7 @@ whoami_cpp_lines = [
     '    constexpr auto vibe     = "Just for fun, I guess...";',
     '    constexpr auto habitat  = "Living in the terminal (CachyOS enjoyer), "',
     '                              "but Windows is my cozy fallback.";',
-    '    constexpr auto loop     = "Clauding my way forward, step by step.";',
+    '    constexpr auto loop     = "while (alive) { learn(); build(); }";',
     '}',
     '',
     '// -- [ Memory Log ] ----------------------------------------------------',
