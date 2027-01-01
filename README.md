@@ -81,6 +81,8 @@
 | PID  STAT  PROJECT     DETAILS                    |
 | 001  RUN   channel-3   NES emulator (WebGL CRT)   |
 | 002  DEV   kintsugi    Go TUI / Windows DISM      |
+| 003  RUN   pilotfish   Mouse config (WebHID)      |
+| 004  RUN   exit-97     SMW ROM hack browser       |
 | [dauin@cachyos ~]$ _                              |
 +---------------------------------------------------+
 ```

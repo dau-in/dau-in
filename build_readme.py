@@ -36,8 +36,9 @@ def build_terminal_box(command, lines, prompt='[dauin@cachyos ~]$ ', blank_befor
     # across monospace fonts.
     header = f'+- {prompt}'
     # blank_before_prompt=False drops one line from the box's height. Only
-    # the projects box uses it, to land at exactly 170px -- the height its
-    # photo gets clamped to, see the note on PHOTO_COL_SPACER.
+    # the projects box uses it. With two projects that landed it on exactly
+    # 170px, its photo's height; with four it is 205px, which still fits the
+    # row (230px -> 234px, measured), see the note on PHOTO_COL_SPACER.
     tail = ['', f'{prompt}_'] if blank_before_prompt else [f'{prompt}_']
     body_lines = [f'$ {command}', ''] + lines + tail
 
@@ -122,6 +123,8 @@ projects_ps_lines = [
     'PID  STAT  PROJECT     DETAILS',
     '001  RUN   channel-3   NES emulator (WebGL CRT)',
     '002  DEV   kintsugi    Go TUI / Windows DISM',
+    '003  RUN   pilotfish   Mouse config (WebHID)',
+    '004  RUN   exit-97     SMW ROM hack browser',
 ]
 
 # Saved in case you want to switch back to it later:
